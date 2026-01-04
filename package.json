@@ -1,0 +1,21 @@
+{
+	"name": "@0x57/prettier-config",
+	"version": "2.0.0",
+	"description": "Shared Prettier configuration used by 0x57 projects",
+	"type": "module",
+	"exports": {
+		".": "./prettier.config.js"
+	},
+	"scripts": {
+		"format": "bun run prettier . -l"
+	},
+	"dependencies": {
+		"prettier": "3.4.2",
+		"prettier-plugin-organize-imports": "^4.1.0",
+		"prettier-plugin-packagejson": "2.4.10",
+		"prettier-plugin-tailwindcss": "0.6.14"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
